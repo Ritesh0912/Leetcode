@@ -1,6 +1,6 @@
 # 📝 242. Valid Anagram (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/valid-anagram/solutions/?envType=problem-list-v2&envId=p031s42s)
+🔗 [Problem Link](https://leetcode.com/problems/valid-anagram/?envType=problem-list-v2&envId=p031s42s)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
