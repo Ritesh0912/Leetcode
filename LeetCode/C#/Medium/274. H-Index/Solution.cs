@@ -7,8 +7,8 @@ public class Solution {
         for(int i =0; i<n ; i++){
             int ele = citations[i];
             int cnt = n-i;
-            if(ele <= cnt){
-                hVal = Math.Max(ele, hVal);
+            if(ele>=cnt){
+                hVal = Math.Max(cnt, hVal);
             }
         }
         return hVal;
