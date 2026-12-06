@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/h-index/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C#-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Array, Sorting, Counting Sort
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 41.5 MB
+- **Runtime:** 6 ms
+- **Memory:** 42.7 MB
 
 ---
 
