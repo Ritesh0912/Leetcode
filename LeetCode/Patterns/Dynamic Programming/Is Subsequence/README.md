@@ -1,6 +1,6 @@
 # 📝 Is Subsequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/is-subsequence)
+🔗 [Problem Link](https://leetcode.com/problems/is-subsequence/?envType=study-plan-v2&envId=top-interview-150)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
