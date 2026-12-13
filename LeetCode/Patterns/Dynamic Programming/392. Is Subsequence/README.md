@@ -8,7 +8,7 @@
 Two Pointers, String, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 64 ms
+- **Runtime:** 1 ms
 - **Memory:** 42.1 MB
 
 ---
