@@ -1,10 +1,8 @@
 class Solution {
     public boolean isSubsequence(String s, String t) {
-        int i, j = 0;
-        for( i=0; i<s.length();i++) {
-            while(j<t.length() && s.charAt(i)!=t.charAt(j)) { j++; }
-            if(j>=t.length()) break;    
-            j++;          
+        int i = 0, j = 0;
+        for( j=0; j<t.length();j++) {
+            if(i<s.length() && s.charAt(i) == t.charAt(j)) { i++; }       
         }
         return i==s.length();        
     }
