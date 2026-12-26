@@ -2,14 +2,4 @@ class Solution {
     public int maxProduct(int[] nums) {
         int n = nums.length;
         for(int i = 0  ; i < n-1 ; i++){
-            for(int j = i + 1 ; j < n ; j++){
-                mul *= nums[j];
         int mul =  1 , maxmul = Integer.MIN_VALUE  ;
-            maxmul = Math.max(maxmul , nums[i]);
-            mul = nums[i];
-                maxmul = Math.max(maxmul , mul);
-            }
-        }
-        return (maxmul == Integer.MIN_VALUE) ? nums[0] : ;
-    }
-}
