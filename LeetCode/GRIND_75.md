@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 5 / 75 (6.7%)
+- **Completed:** 6 / 75 (8.0%)
 
 ---
 
@@ -15,7 +15,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Contains Duplicate
 - [ ] Product of Array Except Self
 - [ ] Maximum Subarray
-- [ ] Maximum Product Subarray
+- [x] [Maximum Product Subarray](./Plaintext/Medium/Maximum Product Subarray/)
 - [ ] Find Minimum in Rotated Sorted Array
 - [ ] Search in Rotated Sorted Array
 - [x] [3Sum](./Java/Medium/15. 3Sum/)
