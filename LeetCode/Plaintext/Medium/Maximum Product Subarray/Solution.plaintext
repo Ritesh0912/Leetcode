@@ -7,3 +7,9 @@ class Solution {
         int mul =  1 , maxmul = Integer.MIN_VALUE  ;
             maxmul = Math.max(maxmul , nums[i]);
             mul = nums[i];
+                maxmul = Math.max(maxmul , mul);
+            }
+        }
+        return maxmul;
+    }
+}
