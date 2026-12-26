@@ -10,6 +10,6 @@ class Solution {
                 maxmul = Math.max(maxmul , mul);
             }
         }
-        return maxmul;
+        return (maxmul == Integer.MIN_VALUE) ? nums[0] : maxmul;
     }
 }
