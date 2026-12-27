@@ -7,23 +7,26 @@ class Solution {
             if(current!='#'){
                 result.append(current);
             }
+            else if(result.length()>0){
+                result.deleteCharAt(result.length()-1);
+            }
         }
 
         for(int j=0; j<t.length();j++){
-            char curr = s.charAt(j);
+            char curr = t.charAt(j);
             if(curr!='#'){
                 stringbuild.append(curr);
             }
+            else if(stringbuild.length()>0){
+                stringbuild.deleteCharAt(stringbuild.length()-1);
+            }
         }
-        String Scurr = result.toString();
-        String Tcurr = stringbuild.toString();
+        // String Scurr = result.toString();
+        // String Tcurr = stringbuild.toString();
 
-        if(Scurr.equals(Tcurr)){
-            return true;
-        }
-        else{
-            return false;
-        }
+        return result.toString().equals(stringbuild.toString());
+
+        
         
     }
 }
